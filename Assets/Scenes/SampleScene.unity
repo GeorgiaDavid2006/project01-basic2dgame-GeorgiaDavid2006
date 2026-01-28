@@ -535,6 +535,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 8e390d78-4d52-47d6-9451-2141800078af
     m_ActionName: 'PlayerMovement/Move[/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8b7c3893-2f91-4429-94bf-753126c80208
+    m_ActionName: 'PlayerMovement/Interact[/Keyboard/space]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: PlayerMovement
@@ -552,6 +556,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1793d67ce5eb82e4dafda4fa5db0e8cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  speed: 5
   moveInput: {x: 0, y: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
